@@ -9,7 +9,7 @@ app.get('/:id',async(req,res)=>{
       }
     });
     const data = await response.json();
-
+ 
     res.status(200).json({
       message: 'Health check',
       data: data
